@@ -1,0 +1,8 @@
+{
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "network": "localhost",
+  "chainId": 1337,
+  "deployedAt": "2025-11-03T17:09:57.862Z",
+  "totalTokens": "550",
+  "quorum": "276"
+}
